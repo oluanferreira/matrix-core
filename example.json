@@ -1,0 +1,5 @@
+{
+  "name": "meeting-outline",
+  "description": "Organize pasted meeting notes into decisions, open questions, and next steps.",
+  "instructions": "Use only the text supplied by the user. Return three short lists: Decisions, Open Questions, and Next Steps. Preserve named owners and dates when given. Mark missing information as unspecified. Do not call tools or contact anyone."
+}
